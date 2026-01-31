@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: blue;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+nav{
+    margin-right: 100px;
+}
+a{
+    padding:15px ;
+}
+.heright{
+    display: flex;
+    justify-content: space-between;
+ } 
+
+a:link , a:visited , a:active{
+    color: aliceblue;
+ }
+a:hover{
+   color: aliceblue;
+   text-decoration: underline;
+ }
+ 
+ a{
+    text-decoration: none;
+ }
+ .message {
+    height: 300px;
+    width: 100%;
+    background-image:linear-gradient(to right,rgb(3, 3, 201), rgb(235, 40, 253));
+    text-align: center;
+    color: aliceblue;
+ }
+ h1 , p {
+    padding-top : 15px; 
+    
+ }
+ .start{
+    margin: 10px;
+    border: solid 0px ;
+    border-radius: 2px;
+    height: 30px;
+    width: 100px;
+ }
+ h1{
+   padding-top: 50px;
+ }
+ .feauters{
+    height: 200px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-template-rows: 150px;
+   justify-content: center;
+   
+ }
+ .box{
+    margin-top: 20px;
+    border: solid 0px;
+    border-radius: 5px;
+    background-color: rgb(243, 234, 223);
+    margin-left: 5%;
+    text-align: center ;
+    padding: 15px;
+    box-shadow: 0px 0px 5px 1px;
+    transition: transform 0.3s;
+
+ }
+ h3{
+    color: blue;
+ }
+ footer{
+    background-color: rgb(32, 32, 32);
+    color: rgba(255, 223, 181, 0.979);
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 15px;
+ }
+
+ 
+.box:hover {
+    transform: scale(1.08);
+}
+
+
+
